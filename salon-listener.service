@@ -1,0 +1,19 @@
+[Unit]
+Description=Salon of Greats Discord Listener
+After=network.target
+
+[Service]
+Type=simple
+User=dimitar
+WorkingDirectory=/home/dimitar/projects/salon-of-greats
+ExecStart=/home/dimitar/projects/salon-of-greats/venv/bin/python /home/dimitar/projects/salon-of-greats/listener.py
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+# Environment
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

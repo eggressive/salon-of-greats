@@ -1,0 +1,12 @@
+[OpenAI]
+OPENAI_API_KEY = sk-your-openai-api-key
+
+[Discord]
+MARCUS_WEBHOOK = https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN
+DAVINCI_WEBHOOK = https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN
+SOCRATES_WEBHOOK = https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN
+
+[Simulation]
+MODEL = gpt-5-mini
+MAX_TOKENS = 500
+ROUNDS = 6
